@@ -1,0 +1,66 @@
+<h1 align="center">Shiva-Vashi</h1>
+
+<p align="center">
+  Open-source tools where Sanskrit texts, local AI and everyday life meet.<br>
+  Private by default · runs on your own machine · MIT licensed
+</p>
+
+<p align="center">
+  <a href="https://www.shiva-vashi.com/"><img src="https://img.shields.io/badge/site-shiva--vashi.com-orange" alt="Website"></a>
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
+  <img src="https://img.shields.io/badge/repos-7-blue" alt="7 public repositories">
+</p>
+
+---
+
+## What we build
+
+**Shiva-Vashi** builds practical software for two kinds of work that rarely share a toolbox: reading, preserving
+and speaking Sanskrit and devotional texts, and running modern AI and data systems on your own hardware. Most
+projects run fully offline with local models (Ollama, vLLM), and none of them needs a cloud account to try.
+
+## Projects
+
+### For practice and study
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Prana**](https://github.com/shiva-vashi/Prana-App) | Free japa (mantra) counter for Android and iOS, with groups and insights. No ads, no account. | Kotlin Multiplatform, Compose |
+| [**Phonetic Validator**](https://github.com/shiva-vashi/Phonetic-Validator) | Turns Sanskrit words into English respellings (`Bhairava` → `By-ruh-vuh`) so TTS voices say them right. | Python, Kokoro TTS, Ollama |
+| [**LifePathIQ**](https://github.com/shiva-vashi/LifePathIQ) | Finance and wellness web app: compound growth, mortgages, portfolio, and the Bhagavad Gita with comments. [Live](https://www.shiva-vashi.com/) | ASP.NET Core, Azure |
+
+### For AI and data
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Trinetra**](https://github.com/shiva-vashi/Trinetra) | RAG ingestion and retrieval: vector search with reranking, plus optional knowledge-graph traversal. | Python, PostgreSQL, Qdrant, Neo4j |
+| [**Pdf Extractor**](https://github.com/shiva-vashi/Pdf-Extractor) | Extracts PDF books to per-page JSON; scores several extractors, OCR for Devanagari and IAST. | Python, PyMuPDF, Tesseract |
+| [**Metrics-Nest**](https://github.com/shiva-vashi/Metrics-Nest) | One local Elasticsearch, Kibana and Filebeat stack with ready dashboards for every app on a host. | Elastic, Docker |
+| [**python-repo-template**](https://github.com/shiva-vashi/python-repo-template) | Template for Python 3.14 apps: layered config, tracking-ID logging, a queued task runner, full CI. | Python, uv, FastAPI |
+
+## How they fit together
+
+```mermaid
+flowchart LR
+    PDF["Scripture and book PDFs"] --> PE["Pdf Extractor<br/>clean text"]
+    PE --> T["Trinetra<br/>search and RAG"]
+    W["Sanskrit word lists"] --> PV["Phonetic Validator<br/>speakable Sanskrit"]
+    PV -. "logs (ECS)" .-> MN["Metrics-Nest<br/>dashboards"]
+    TPL["python-repo-template"] -. "project skeleton" .-> T
+```
+
+## Principles
+
+- **Local first.** Your data and your models stay on your machine unless you choose otherwise.
+- **Readable and tested.** Every repo has CI, a changelog and docs you can follow from a fresh clone.
+- **Respect for the texts.** Sanskrit is spelled in IAST, sources are cited, and tools never rewrite scripture.
+
+## Get involved
+
+- ⭐ Star a project you find useful. It helps others find it.
+- Look for [`good first issue`](https://github.com/search?q=org%3Ashiva-vashi+label%3A%22good+first+issue%22+state%3Aopen&type=issues) across the org.
+- Ask questions or share ideas in a repo's **Discussions** tab.
+- Read [CONTRIBUTING](https://github.com/shiva-vashi/.github/blob/main/CONTRIBUTING.md) and our
+  [Code of Conduct](https://github.com/shiva-vashi/.github/blob/main/CODE_OF_CONDUCT.md).
+
+<sub>Maintained by [@veerendrahari](https://github.com/veerendrahari).</sub>
