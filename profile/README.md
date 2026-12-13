@@ -35,7 +35,7 @@ projects run fully offline with local models (Ollama, vLLM), and none of them ne
 |---|---|---|
 | [**Trinetra**](https://github.com/shiva-vashi/Trinetra) | RAG ingestion and retrieval: vector search with reranking, plus optional knowledge-graph traversal. | Python, PostgreSQL, Qdrant, Neo4j |
 | [**Pdf Extractor**](https://github.com/shiva-vashi/Pdf-Extractor) | Extracts PDF books to per-page JSON; scores several extractors, OCR for Devanagari and IAST. | Python, PyMuPDF, Tesseract |
-| [**Metrics-Nest**](https://github.com/shiva-vashi/Metrics-Nest) | One local Elasticsearch, Kibana and Filebeat stack with ready dashboards for every app on a host. | Elastic, Docker |
+| [**Metrics-Nest**](https://github.com/shiva-vashi/Metrics-Nest) | The shared observability hub: every Shiva-Vashi app logs here, into one Elastic stack with per-app dashboards. | Elastic, Docker |
 | [**python-repo-template**](https://github.com/shiva-vashi/python-repo-template) | Template for Python 3.14 apps: layered config, tracking-ID logging, a queued task runner, full CI. | Python, uv, FastAPI |
 
 ## How they fit together
@@ -45,9 +45,12 @@ flowchart LR
     PDF["Scripture and book PDFs"] --> PE["Pdf Extractor<br/>clean text"]
     PE --> T["Trinetra<br/>search and RAG"]
     W["Sanskrit word lists"] --> PV["Phonetic Validator<br/>speakable Sanskrit"]
-    PV -. "logs (ECS)" .-> MN["Metrics-Nest<br/>dashboards"]
     TPL["python-repo-template"] -. "project skeleton" .-> T
+    PE & T & PV & LP["LifePathIQ"] & PR["Prana"] -. "logs (ECS)" .-> MN["Metrics-Nest<br/>one log stack, per-app dashboards"]
 ```
+
+Every app writes Elastic Common Schema events, and **Metrics-Nest** collects them all into one Elasticsearch
+and Kibana stack, with a dashboard set per app.
 
 ## Principles
 
