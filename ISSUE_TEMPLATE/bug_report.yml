@@ -1,21 +1,31 @@
 name: Bug report
-description: Something doesn't work as documented.
+description: Something fails, crashes or gives a wrong result.
+title: "[Bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: Thanks for reporting. Please search existing issues first. Security problems go to SECURITY.md, not here.
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: The part of the project that fails.
+      placeholder: CLI, Web UI, upload step, build, docs ...
+    validations:
+      required: true
   - type: textarea
     id: what-happened
     attributes:
       label: What happened?
-      description: What you did, what you expected, and what happened instead.
+      description: What you saw, and what you expected instead.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to reproduce
+      description: The exact commands or clicks. Leave out secrets and tokens.
       placeholder: |
         1. Run ...
         2. Open ...
@@ -32,10 +42,13 @@ body:
   - type: input
     id: environment
     attributes:
-      label: Environment
-      placeholder: Windows 11, Python 3.12 / Android 15, Pixel 8
+      label: OS, runtime version and hardware
+      placeholder: Windows 11, Python 3.14, RTX 4070 / Android 15, Pixel 8
+    validations:
+      required: true
   - type: textarea
     id: logs
     attributes:
-      label: Logs or screenshots
+      label: Error output, logs or screenshots
+      description: The traceback or the relevant log lines. Leave out secrets and tokens.
       render: text
