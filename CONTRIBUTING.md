@@ -6,7 +6,7 @@ its own; where a repository has one, follow that instead.
 ## Ways to help
 
 - **Report a bug** or **suggest a feature** with the issue forms in the repository.
-- **Ask a question** in the repository's Discussions tab.
+- **Ask a question** or share an idea in [Community Discussions](https://github.com/shiva-vashi/Community/discussions).
 - **Pick up an issue** labelled [`good first issue`](https://github.com/search?q=org%3Ashiva-vashi+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
   or `help wanted`. Comment on it first so work isn't duplicated.
 - **Improve the docs.** Fixes to typos, unclear steps and Sanskrit spellings are always welcome.

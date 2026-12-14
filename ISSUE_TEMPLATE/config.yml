@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions and ideas
-    url: https://github.com/orgs/shiva-vashi/discussions
-    about: Ask in Discussions instead of opening an issue.
+    url: https://github.com/shiva-vashi/Community/discussions
+    about: Ask in the Community discussions instead of opening an issue.
   - name: Report a security problem
     url: https://github.com/shiva-vashi/.github/blob/main/SECURITY.md
     about: Report it privately, never in a public issue.

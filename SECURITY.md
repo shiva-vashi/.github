@@ -19,8 +19,7 @@ You can expect:
 
 ## Scope
 
-In scope: code in the `shiva-vashi` repositories and the releases built from them, and the live site
-<https://www.shiva-vashi.com/>.
+In scope: code in the `shiva-vashi` repositories and the releases built from them.
 
 Out of scope: problems in third-party dependencies that are already reported upstream, and findings that need
 physical access to a user's device.

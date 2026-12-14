@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.shiva-vashi.com/"><img src="https://img.shields.io/badge/site-shiva--vashi.com-orange" alt="Website"></a>
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
   <img src="https://img.shields.io/badge/repos-7-blue" alt="7 public repositories">
 </p>
@@ -27,7 +26,7 @@ projects run fully offline with local models (Ollama, vLLM), and none of them ne
 |---|---|---|
 | [**Prana**](https://github.com/shiva-vashi/Prana-App) | Free japa (mantra) counter for Android and iOS, with groups and insights. No ads, no account. | Kotlin Multiplatform, Compose |
 | [**Phonetic Validator**](https://github.com/shiva-vashi/Phonetic-Validator) | Turns Sanskrit words into English respellings (`Bhairava` → `By-ruh-vuh`) so TTS voices say them right. | Python, Kokoro TTS, Ollama |
-| [**LifePathIQ**](https://github.com/shiva-vashi/LifePathIQ) | Finance and wellness web app: compound growth, mortgages, portfolio, and the Bhagavad Gita with comments. [Live](https://www.shiva-vashi.com/) | ASP.NET Core, Azure |
+| [**LifePathIQ**](https://github.com/shiva-vashi/LifePathIQ) | Finance and wellness web app: compound growth, mortgages, portfolio, and the Bhagavad Gita with comments. | ASP.NET Core, Azure |
 
 ### For AI and data
 
@@ -62,7 +61,7 @@ and Kibana stack, with a dashboard set per app.
 
 - ⭐ Star a project you find useful. It helps others find it.
 - Look for [`good first issue`](https://github.com/search?q=org%3Ashiva-vashi+label%3A%22good+first+issue%22+state%3Aopen&type=issues) across the org.
-- Ask questions or share ideas in a repo's **Discussions** tab.
+- Ask questions, share ideas and follow announcements in [**Community Discussions**](https://github.com/shiva-vashi/Community/discussions).
 - Read [CONTRIBUTING](https://github.com/shiva-vashi/.github/blob/main/CONTRIBUTING.md) and our
   [Code of Conduct](https://github.com/shiva-vashi/.github/blob/main/CODE_OF_CONDUCT.md).
 
