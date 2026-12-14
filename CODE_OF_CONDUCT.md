@@ -11,7 +11,8 @@ Shiva-Vashi projects adopt the [Contributor Covenant, version 2.1](https://www.c
 
 ## Enforcement
 
-Report unacceptable behavior privately to the maintainer, [@veerendrahari](https://github.com/veerendrahari).
+Report unacceptable behavior privately by email to [shiva.vashi.hari@gmail.com](mailto:shiva.vashi.hari@gmail.com).
+The maintainer, [@veerendrahari](https://github.com/veerendrahari), reads every report.
 Reports are handled confidentially.
 Maintainers may remove comments, lock threads, or block contributors who break this code, following the
 Contributor Covenant's enforcement guidelines.
