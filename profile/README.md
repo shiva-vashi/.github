@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
-  <img src="https://img.shields.io/badge/repos-7-blue" alt="7 public repositories">
+  <a href="https://github.com/orgs/shiva-vashi/repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fshiva-vashi&query=%24.public_repos&label=repos&color=blue" alt="Public repositories"></a>
 </p>
 
 ---
