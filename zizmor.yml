@@ -1,0 +1,6 @@
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        "shiva-vashi/*": ref-pin
+        "*": hash-pin
