@@ -35,7 +35,15 @@ projects run fully offline with local models (Ollama, vLLM), and none of them ne
 | [**Trinetra**](https://github.com/shiva-vashi/Trinetra) | RAG ingestion and retrieval: vector search with reranking, plus optional knowledge-graph traversal. | Python, PostgreSQL, Qdrant, Neo4j |
 | [**Pdf Extractor**](https://github.com/shiva-vashi/Pdf-Extractor) | Extracts PDF books to per-page JSON; scores several extractors, OCR for Devanagari and IAST. | Python, PyMuPDF, Tesseract |
 | [**Metrics-Nest**](https://github.com/shiva-vashi/Metrics-Nest) | The shared observability hub: every Shiva-Vashi app logs here, into one Elastic stack with per-app dashboards. | Elastic, Docker |
+
+### For building software
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**ActionHub**](https://github.com/shiva-vashi/Project-ActionHub) | Self-hosted task portal: runs every onboarded repo's command-line tasks through one queue, with a web UI, console and API. | Python |
+| [**Software Building Agent**](https://github.com/shiva-vashi/Software-Building-Agent) | Custom agent for GitHub Copilot and Claude Code that builds features through five agent teams with sign-off gates. | Prompts, agents |
 | [**python-repo-template**](https://github.com/shiva-vashi/python-repo-template) | Template for Python 3.14 apps: layered config, tracking-ID logging, a queued task runner, full CI. | Python, uv, FastAPI |
+| [**shared-workflows**](https://github.com/shiva-vashi/shared-workflows) | Reusable GitHub Actions workflows that every Shiva-Vashi repo calls for CI. | GitHub Actions |
 
 ## How they fit together
 
@@ -45,11 +53,13 @@ flowchart LR
     PE --> T["Trinetra<br/>search and RAG"]
     W["Sanskrit word lists"] --> PV["Phonetic Validator<br/>speakable Sanskrit"]
     TPL["python-repo-template"] -. "project skeleton" .-> T
-    PE & T & PV & LP["LifePathIQ"] & PR["Prana"] -. "logs (ECS)" .-> MN["Metrics-Nest<br/>one log stack, per-app dashboards"]
+    AH["ActionHub<br/>one task queue"] -. "runs CLI tasks" .-> PE & PV
+    PE & T & PV & LP["LifePathIQ"] & PR["Prana"] & AH -. "logs (ECS)" .-> MN["Metrics-Nest<br/>one log stack, per-app dashboards"]
 ```
 
 Every app writes Elastic Common Schema events, and **Metrics-Nest** collects them all into one Elasticsearch
-and Kibana stack, with a dashboard set per app.
+and Kibana stack, with a dashboard set per app. **ActionHub** runs the command-line tasks of onboarded repos from
+one queue, and **shared-workflows** gives every repo the same CI.
 
 ## Principles
 
